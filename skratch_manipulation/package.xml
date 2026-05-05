@@ -1,0 +1,43 @@
+<?xml version="1.0"?>
+<package format="2">
+  <name>skratch_manipulation</name>
+  <version>0.1.0</version>
+  <description>
+    Kinova Gen3 arm visualization and manipulation utilities for the Skratch robot platform.
+    Provides xacro description, RViz visualization with interactive joint sliders,
+    and a dedicated Gazebo manipulation lab world.
+  </description>
+
+  <maintainer email="b-it-bots@h-brs.de">b-it-bots</maintainer>
+  <license>Apache-2.0</license>
+
+  <buildtool_depend>ament_cmake</buildtool_depend>
+
+  <!-- Description -->
+  <depend>xacro</depend>
+  <depend>kortex_description</depend>
+
+  <!-- Launch -->
+  <depend>launch</depend>
+  <depend>launch_ros</depend>
+
+  <!-- Python runtime -->
+  <depend>rclpy</depend>
+  <depend>sensor_msgs</depend>
+  <depend>std_msgs</depend>
+
+  <!-- Visualization -->
+  <depend>robot_state_publisher</depend>
+  <depend>joint_state_publisher</depend>
+  <depend>joint_state_publisher_gui</depend>
+  <depend>rviz2</depend>
+
+  <!-- Simulation (optional Gazebo world) -->
+  <depend>gazebo_ros</depend>
+  <depend>gazebo_ros_pkgs</depend>
+  <depend>tf2_ros</depend>
+
+  <export>
+    <build_type>ament_cmake</build_type>
+  </export>
+</package>

@@ -1,0 +1,19 @@
+Day 1,
+
+Imported the kinova arm and then gui for jointstates
+	- able to run it with the command and able to run the launch file to with kinova visualization.
+	- After testing shifting gron gen3 lite to 7 dof arm
+
+command to move the arm to a specific position:
+1. ros2 topic pub --once /target_joint_state sensor_msgs/msg/JointState \
+     "{name: ['kinova_joint_1','kinova_joint_2','kinova_joint_3', \
+              'kinova_joint_4','kinova_joint_5','kinova_joint_6','kinova_joint_7'], \
+       position: [0.0, 0.26, 3.14, -2.27, 0.0, 0.0, 0.0]}"
+
+2. ros2 run skratch_manipulation send_joint_target.py 0 0 0 0 0 0 0
+
+3. ros2 run skratch_manipulation send_joint_target.py --pos "{0,0,0,0,0,0,0}"
+
+4. ros2 run skratch_manipulation send_joint_target.py --pos "[0, 0, 0, 0, 0, 0, 0]"
+
+To add singularity avoidance.
